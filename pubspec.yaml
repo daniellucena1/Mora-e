@@ -1,0 +1,38 @@
+name: alarmy
+description: "Alarm app that requires QR code scan to dismiss."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  alarm: ^4.0.2
+  mobile_scanner: ^5.2.3
+  shared_preferences: ^2.3.2
+  provider: ^6.1.2
+  uuid: ^4.5.1
+  permission_handler: ^11.3.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/screen.png"
+  adaptive_icon_background: "#0E0E1A"
+  adaptive_icon_foreground: "assets/images/screen.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/images/
